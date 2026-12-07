@@ -163,6 +163,32 @@
   footer a{font-weight:600}
   footer a:hover{color:var(--red-bright)}
 
+  /* ---------- designed graphics (no video stills) ---------- */
+  #product .poster{background:var(--cream);color:var(--ink);border:2px solid var(--ink);border-radius:4px;padding:20px 16px 16px;text-align:center}
+  .label-top{font-size:9.5px;font-weight:700;letter-spacing:3.5px;text-transform:uppercase;border-bottom:1.5px solid var(--ink);padding-bottom:9px}
+  .label-name{font-family:'Anton',sans-serif;font-size:41px;line-height:1.02;margin:14px 0 2px;color:var(--red-deep);text-transform:uppercase}
+  .label-script{font-family:'Caveat',cursive;font-size:23px;font-weight:700}
+  .label-rule{display:flex;align-items:center;gap:8px;margin:13px 0 10px;font-size:11px}
+  .label-rule::before,.label-rule::after{content:"";flex:1;border-top:1.5px solid var(--ink)}
+  .label-bot{font-size:9px;font-weight:700;letter-spacing:2.2px;line-height:1.9;text-transform:uppercase}
+  .label-bot b{color:var(--red-deep)}
+  .mini-card .thumb{background:radial-gradient(300px 200px at 50% 0%,#3a2413,var(--bg2));display:flex;align-items:center;justify-content:center;height:190px}
+  .mini-card .tword{font-family:'Anton',sans-serif;font-size:34px;color:var(--cream);letter-spacing:1px;transform:rotate(-3deg)}
+  .mini-card .tword em{font-style:normal;color:var(--red-bright)}
+  .fmt .fimg{display:flex;align-items:center;justify-content:center;height:230px;text-align:center;padding:18px}
+  .tile-word{font-family:'Anton',sans-serif;font-size:clamp(26px,3.4vw,38px);line-height:1.05;text-transform:uppercase}
+  .tile-sub{font-size:11px;font-weight:700;letter-spacing:2.4px;margin-top:8px;text-transform:uppercase;opacity:.85}
+  .t-red{background:linear-gradient(150deg,#c1272d,#8e1a20);color:#fff}
+  .t-cream{background:var(--cream);color:var(--ink)}
+  .t-cream .tile-sub{color:var(--red-deep)}
+  .t-brown{background:linear-gradient(150deg,#4a2f18,#2a1a0c);color:var(--cream)}
+  .t-ink{background:#0f0b06;color:var(--cream)}
+  .t-ink .tile-sub{color:var(--red-bright)}
+  .closing .cimg{display:flex;align-items:center;justify-content:center;background:linear-gradient(150deg,#c1272d,#7e161c);min-height:280px;padding:30px}
+  .manifesto{font-family:'Anton',sans-serif;color:#fff;font-size:clamp(30px,4.6vw,46px);line-height:1.08;text-transform:uppercase;text-align:center}
+  .manifesto .script{display:block;font-family:'Caveat',cursive;font-size:24px;text-transform:none;color:#ffd9c9;margin-bottom:10px}
+  @media(min-width:900px){.fmt .fimg{height:270px}}
+
   /* ---------- menu overlay ---------- */
   #menu{position:fixed;inset:0;z-index:100;background:var(--bg);display:none;flex-direction:column;justify-content:center;padding:30px 34px 30px 86px}
   #menu.open{display:flex}
@@ -213,7 +239,13 @@
 </div>
 
 <div id="product" aria-hidden="true">
-  <div class="poster"><img src="assets/hero.jpg" alt=""></div>
+  <div class="poster">
+    <div class="label-top">Farman · Creator Co.</div>
+    <div class="label-name">Unlived<br>Lives</div>
+    <div class="label-script">what if…?</div>
+    <div class="label-rule">✦ ✦ ✦</div>
+    <div class="label-bot">Animated What If Series<br><b>Est. 2026 · Pakistan</b><br>100% Original · No Shortcuts</div>
+  </div>
   <div class="stamp"><span>FARMAN</span><b>ORIGINAL</b><span>EST. 2026</span></div>
 </div>
 
@@ -251,7 +283,7 @@
     <div class="band-grid">
       <div class="mini-card reveal">
         <a href="https://www.youtube.com/@unlivedlives-b1v" target="_blank" rel="noopener">
-          <div class="thumb"><img src="assets/unlived-card.jpg" alt="Unlived Lives episode still"><div class="play"><span>▶</span></div></div>
+          <div class="thumb"><div class="tword">WHAT <em>IF…?</em></div><div class="play"><span>▶</span></div></div>
         </a>
         <div class="cap">Hear it from the creator himself —</div>
       </div>
@@ -288,10 +320,10 @@
     <div class="script">Availability:</div>
     <h2 class="mega-solid">Always On</h2>
     <div class="fmt-row">
-      <div class="fmt reveal"><div class="fimg"><img src="assets/unlived-card.jpg" alt="What If long-form series"></div><div class="fn">What If Series</div><div class="fs">LONG-FORM · FLAGSHIP</div></div>
-      <div class="fmt reveal"><div class="fimg"><img src="assets/history-card.jpg" alt="History in a Minute Shorts"></div><div class="fn">History Shorts</div><div class="fs">60 SECONDS · DAILY ENERGY</div></div>
-      <div class="fmt reveal"><div class="fimg"><img src="assets/booklesson.jpg" alt="48 Laws daily lessons"></div><div class="fn">Daily Lessons</div><div class="fs">48 LAWS · IN ACTION</div></div>
-      <div class="fmt reveal"><div class="fimg"><img src="assets/hero.jpg" alt="Original animated stories"></div><div class="fn">Original Stories</div><div class="fs">ANIMATED · FRAME BY FRAME</div></div>
+      <div class="fmt reveal"><div class="fimg t-brown"><div><div class="tile-word">What If…?</div><div class="tile-sub">One question per episode</div></div></div><div class="fn">What If Series</div><div class="fs">LONG-FORM · FLAGSHIP</div></div>
+      <div class="fmt reveal"><div class="fimg t-red"><div><div class="tile-word">60 Seconds</div><div class="tile-sub">True stories only</div></div></div><div class="fn">History Shorts</div><div class="fs">60 SECONDS · DAILY ENERGY</div></div>
+      <div class="fmt reveal"><div class="fimg t-ink"><div><div class="tile-word">48 Laws</div><div class="tile-sub">Power, in action</div></div></div><div class="fn">Daily Lessons</div><div class="fs">48 LAWS · IN ACTION</div></div>
+      <div class="fmt reveal"><div class="fimg t-cream"><div><div class="tile-word">Originals</div><div class="tile-sub">Frame by frame</div></div></div><div class="fn">Original Stories</div><div class="fs">ANIMATED · FRAME BY FRAME</div></div>
     </div>
   </section>
 
@@ -324,7 +356,7 @@
 
   <!-- CLOSING -->
   <section class="closing" id="closing">
-    <div class="cimg reveal"><img src="assets/booklesson.jpg" alt="Stick-figure lesson still from 48 Laws Daily"></div>
+    <div class="cimg reveal"><div class="manifesto"><span class="script">the house rule —</span>No lazy<br>shortcuts.<br>Ever.</div></div>
     <div class="reveal">
       <div class="script">The craft —</div>
       <h2 class="mega-solid">Videos Speak.<br>Comments Rumble.</h2>
