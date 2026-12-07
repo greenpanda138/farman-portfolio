@@ -3,268 +3,306 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Farman Shah — Content Creator & Animator</title>
-<meta name="description" content="Farman Shah is a video creator and animator from Pakistan. Creator of Unlived Lives (What If animated series) and History in a Minute (animated history Shorts). Stories people finish — and remember.">
+<title>FARMAN — Unlimited Stories | Unlived Lives</title>
+<meta name="description" content="Farman Shah — creator of Unlived Lives. Unlimited stories: What If animated videos, 60-second history and daily lessons in power. Brewed frame by frame in Pakistan.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600;700&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root{
-    --black:#0b0b0d;
-    --panel:#121214;
-    --orange:#ff5a1f;
-    --orange-deep:#c22e07;
-    --grad:linear-gradient(135deg,#ff7a18 0%,#ff3d2e 52%,#a11204 100%);
-    --txt:#f5f3ef;
-    --muted:#a7a49c;
-    --line:rgba(255,255,255,.09);
+    --cream:#f2ecdc;
+    --cream2:#ece4cf;
+    --ink:#17130e;
+    --red:#b3232a;
+    --red-deep:#8e1a20;
+    --brown:#5a3a22;
+    --muted:#6d6353;
+    --line:#17130e;
   }
   *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   html{scroll-behavior:smooth}
-  body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--black);color:var(--txt);line-height:1.6;overflow-x:hidden}
-  h1,h2,h3{font-family:'Sora',sans-serif;line-height:1.05;letter-spacing:-1px}
+  body{font-family:'Archivo',Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55;overflow-x:hidden}
+  body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:1;opacity:.5;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E")}
   img{display:block;max-width:100%}
   a{color:inherit;text-decoration:none}
-  .page{max-width:1240px;margin:0 auto;padding:12px 12px 0}
+  .anton{font-family:'Anton',Impact,sans-serif;font-weight:400;text-transform:uppercase}
+  .script{font-family:'Caveat',cursive;font-weight:700}
 
-  /* ---------- hero panel ---------- */
-  .hero{background:var(--grad);border-radius:28px;position:relative;overflow:hidden;padding:22px 22px 0}
-  .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(700px 420px at 78% 30%,rgba(255,214,150,.35),transparent 60%),radial-gradient(600px 500px at 8% 110%,rgba(90,0,0,.35),transparent 60%)}
-  .nav{position:relative;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:14px}
-  .logo{font-family:'Sora',sans-serif;font-weight:800;font-size:19px;color:#fff;letter-spacing:-.3px}
-  .logo span{color:#ffd9c9}
-  .nav-links{display:none;gap:30px}
-  .nav-links a{font-weight:600;font-size:14.5px;color:rgba(255,255,255,.92)}
-  .nav-links a:hover{color:#fff;text-decoration:underline;text-underline-offset:5px}
-  .touch-btn{display:inline-flex;align-items:center;gap:9px;background:#fff;color:#161616;font-weight:700;font-size:14px;padding:8px 8px 8px 18px;border-radius:999px;box-shadow:0 10px 24px rgba(90,10,0,.3);transition:transform .15s}
-  .touch-btn:active{transform:scale(.96)}
-  .touch-btn .arr{width:30px;height:30px;border-radius:50%;background:var(--orange);color:#fff;display:flex;align-items:center;justify-content:center;font-size:15px}
-  .hero-grid{position:relative;z-index:4;margin-top:38px}
-  .hero-copy .hey{font-weight:600;font-size:16.5px;color:rgba(255,255,255,.94);margin-bottom:8px}
-  .hero-copy h1{font-size:57px;font-weight:800;color:#fff;line-height:.99}
-  .hero-side{margin-top:22px;max-width:330px}
-  .hero-side .big{font-family:'Sora',sans-serif;font-weight:700;font-size:19.5px;line-height:1.3;color:#fff;letter-spacing:-.3px}
-  .hero-side .small{margin-top:9px;font-size:14px;color:rgba(255,255,255,.82)}
-  .hero-img{position:relative;z-index:3;margin:26px -22px 0;height:340px}
-  .hero-img img{width:100%;height:100%;object-fit:cover;object-position:center 22%;filter:saturate(.92) contrast(1.03);
-    -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 14%,#000 82%,transparent 100%);
-            mask-image:linear-gradient(180deg,transparent 0,#000 14%,#000 82%,transparent 100%)}
-  .hero-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,90,31,0) 55%,rgba(190,40,5,.55));mix-blend-mode:multiply}
-  .skills-row{position:relative;z-index:5;display:grid;grid-template-columns:1fr 1fr;gap:18px 14px;padding:20px 0 26px;border-top:1px solid rgba(255,255,255,.22);margin-top:-6px}
-  .skill .no{font-family:'Sora',sans-serif;font-weight:700;font-size:13px;color:#ffb59d}
-  .skill .no::before{content:"#";color:#fff;opacity:.75}
-  .skill .nm{font-weight:600;font-size:14.5px;color:#fff;margin-top:2px}
+  /* distressed red display type */
+  .mega{
+    font-family:'Anton',Impact,sans-serif;text-transform:uppercase;color:var(--red);
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='d'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.55' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .16 0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23d)'/%3E%3C/svg%3E"),linear-gradient(var(--red),var(--red));
+    -webkit-background-clip:text;background-clip:text;
+  }
+  .mega-solid{font-family:'Anton',Impact,sans-serif;text-transform:uppercase;color:var(--ink)}
 
-  /* ---------- trusted strip ---------- */
-  .trusted{padding:38px 6px 8px}
-  .trusted .trow{display:flex;flex-wrap:wrap;align-items:center;gap:20px 34px}
-  .trusted .tlabel{font-size:13px;color:var(--muted);font-weight:600;max-width:130px;line-height:1.45}
-  .brand-mark{display:flex;align-items:center;gap:9px;font-family:'Sora',sans-serif;font-weight:700;font-size:17.5px;color:#e9e6df;opacity:.92}
-  .brand-mark .shape{width:21px;height:21px;flex:none;display:inline-flex;align-items:center;justify-content:center}
-  .shape .c1{width:17px;height:17px;border:3px solid #e9e6df;border-radius:50%}
-  .shape .c2{width:16px;height:16px;background:#e9e6df;clip-path:polygon(50% 0,100% 100%,0 100%)}
-  .shape .c3{width:17px;height:17px;background:linear-gradient(90deg,#e9e6df 50%,transparent 50%);border:3px solid #e9e6df;border-radius:50%}
-  .shape .c4{position:relative;width:22px;height:15px}
-  .shape .c4::before,.shape .c4::after{content:"";position:absolute;top:0;width:14px;height:14px;border:3px solid #e9e6df;border-radius:50%}
-  .shape .c4::before{left:0}.shape .c4::after{right:0}
+  /* ---------- left rail + top bar ---------- */
+  .rail{position:fixed;left:0;top:0;bottom:0;width:52px;border-right:2px solid var(--line);z-index:60;display:flex;flex-direction:column;align-items:center;padding-top:16px;gap:22px;background:var(--cream)}
+  .rail button{background:none;border:0;font-size:19px;cursor:pointer;color:var(--ink);line-height:1}
+  .rail .rv{writing-mode:vertical-rl;font-size:11px;font-weight:700;letter-spacing:3px;color:var(--muted);margin-top:auto;margin-bottom:18px;text-transform:uppercase}
+  .topbar{position:fixed;top:0;left:52px;right:0;z-index:55;display:flex;justify-content:space-between;align-items:flex-start;padding:16px 18px 0;pointer-events:none}
+  .topbar>*{pointer-events:auto}
+  .wordmark{font-family:'Anton',Impact,sans-serif;font-size:24px;letter-spacing:1px;color:var(--red-deep);line-height:1}
+  .wordmark small{display:block;font-family:'Archivo',sans-serif;font-size:9.5px;font-weight:700;letter-spacing:4.5px;color:var(--ink);margin-top:2px}
+  .buy-btn{background:var(--red);color:#fff;font-family:'Anton',Impact,sans-serif;letter-spacing:1.5px;font-size:14.5px;padding:13px 24px;border:0;cursor:pointer;box-shadow:0 10px 24px rgba(179,35,42,.35);transition:transform .15s,background .2s}
+  .buy-btn:hover{background:var(--red-deep)}
+  .buy-btn:active{transform:scale(.96)}
 
-  /* ---------- about ---------- */
-  section.block{padding:56px 6px 10px}
-  .kicker{color:var(--orange);font-weight:700;font-size:15.5px;margin-bottom:14px}
-  .about-grid{display:grid;gap:22px}
-  .about-grid h2{font-size:36px;font-weight:800;line-height:1.12}
-  .about-side p{font-family:'Sora',sans-serif;font-weight:600;font-size:18.5px;line-height:1.45;letter-spacing:-.2px;color:#ece9e2}
-  .about-side .sub{margin-top:14px;font-family:'Plus Jakarta Sans',sans-serif;font-weight:500;font-size:14.5px;color:var(--muted);letter-spacing:0}
-  .about-side .touch-btn{background:var(--orange);color:#fff;margin-top:20px;padding:9px 9px 9px 20px;box-shadow:0 12px 26px rgba(255,90,31,.3)}
-  .about-side .touch-btn .arr{background:#fff;color:var(--orange)}
-  .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:36px}
-  .stat{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:20px 18px}
-  .stat .n{font-family:'Sora',sans-serif;font-size:31px;font-weight:800}
-  .stat .n em{font-style:normal;color:var(--orange)}
-  .stat .l{font-size:13px;color:var(--muted);font-weight:600;margin-top:2px}
+  main{margin-left:52px;position:relative;z-index:2}
 
-  /* ---------- projects ---------- */
-  .cards{display:grid;gap:16px;margin-top:8px}
-  .pcard{border-radius:24px;overflow:hidden;position:relative;background:var(--panel);border:1px solid var(--line)}
-  .pcard .pimg{height:300px;overflow:hidden}
-  .pcard img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.06);transition:filter .45s,transform .6s}
-  .pcard:hover img{filter:grayscale(0);transform:scale(1.045)}
-  .pcard .pbody{padding:19px 20px 21px;display:flex;justify-content:space-between;align-items:center;gap:12px}
-  .pcard h3{font-size:19.5px;letter-spacing:-.4px}
-  .pcard .pt{font-size:13.5px;color:var(--muted);font-weight:600;margin-top:3px}
-  .pcard .parr{flex:none;width:42px;height:42px;border-radius:50%;border:1.5px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:16px;color:#fff;transition:.25s}
-  .pcard:hover .parr{background:var(--orange);border-color:var(--orange);transform:rotate(-38deg)}
+  /* ---------- fixed product ---------- */
+  #product{position:fixed;left:50%;top:54%;width:min(272px,58vw);z-index:20;transform:translate(-50%,-50%) rotate(-5deg);pointer-events:none;transition:opacity .4s ease;filter:drop-shadow(0 34px 34px rgba(60,30,5,.35))}
+  #product .poster{border-radius:6px;overflow:hidden;border:1px solid rgba(23,19,14,.25)}
+  #product img{width:100%;height:auto}
+  #product .stamp{position:absolute;top:-34px;right:-30px;width:86px;height:86px;border:2.5px solid var(--ink);border-radius:50%;background:var(--cream);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-size:8.5px;font-weight:700;letter-spacing:1.2px;line-height:1.5;transform:rotate(12deg);padding:8px}
+  #product .stamp b{font-family:'Anton',sans-serif;font-size:12.5px;letter-spacing:.5px}
+  #product.gone{opacity:0}
 
-  /* ---------- services list ---------- */
-  .svc-row{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:19px 4px;border-bottom:1px solid var(--line)}
-  .svc-row:first-of-type{border-top:1px solid var(--line)}
-  .svc-row .sn{font-family:'Sora',sans-serif;font-weight:700;color:var(--orange);font-size:14px}
-  .svc-row h3{font-size:19px;letter-spacing:-.3px}
-  .svc-row p{color:var(--muted);font-size:14px;max-width:520px}
-  .svc-row .sarr{color:var(--muted);font-size:17px;flex:none}
+  /* ---------- hero ---------- */
+  .hero{min-height:100svh;position:relative;padding:110px 20px 60px;display:flex;flex-direction:column;justify-content:center}
+  .hero .giant{font-size:clamp(58px,13.5vw,168px);line-height:.94;text-align:center;letter-spacing:.5px}
+  .hero-lower{display:grid;gap:26px;margin-top:44px;position:relative;z-index:6}
+  .hero-left .script{font-size:27px;transform:rotate(-2deg);display:inline-block}
+  .hero-left h2{font-size:clamp(38px,6vw,64px);line-height:.98;margin:4px 0 14px}
+  .hero-left p{font-size:14.5px;color:#3d362b;max-width:400px}
+  .black-btn{display:inline-block;margin-top:18px;background:var(--ink);color:var(--cream);font-family:'Anton',sans-serif;letter-spacing:1.5px;font-size:14px;padding:13px 26px;transition:.2s}
+  .black-btn:hover{background:var(--red)}
+  .specbox{border:2px solid var(--line);padding:18px 20px;background:rgba(242,236,220,.85);max-width:400px}
+  .spec{display:flex;gap:16px;padding:11px 0;border-bottom:1px solid rgba(23,19,14,.25);align-items:flex-start}
+  .spec:last-child{border-bottom:0}
+  .spec .sv{font-family:'Anton',sans-serif;font-size:33px;line-height:1;min-width:96px}
+  .spec .sl{font-size:11px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase}
+  .spec .sd{font-size:12.5px;color:var(--muted);margin-top:2px}
+  .spec .sd a{font-weight:700;text-decoration:underline;text-underline-offset:3px}
 
-  /* ---------- footer cta ---------- */
-  .cta-panel{margin:60px 0 0;background:var(--grad);border-radius:28px;padding:42px 24px;text-align:center;position:relative;overflow:hidden}
-  .cta-panel::before{content:"";position:absolute;inset:0;background:radial-gradient(500px 260px at 50% -10%,rgba(255,220,170,.4),transparent 65%)}
-  .cta-panel h2{position:relative;font-size:33px;color:#fff;font-weight:800;line-height:1.12}
-  .cta-panel p{position:relative;color:rgba(255,255,255,.88);margin:12px auto 24px;max-width:440px;font-size:15px}
-  .cta-panel .touch-btn{position:relative}
-  footer{padding:30px 6px 34px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;color:var(--muted);font-size:13.5px}
-  footer .fl{font-family:'Sora',sans-serif;font-weight:800;color:#ece9e2;font-size:16px}
-  footer .socials{display:flex;gap:18px;font-weight:600}
-  footer .socials a:hover{color:#fff}
+  /* ---------- storyfeels ---------- */
+  .band{padding:70px 20px 30px;position:relative}
+  .band .giant{font-size:clamp(56px,12.5vw,158px);line-height:.95;text-align:center}
+  .band-grid{display:grid;gap:26px;margin-top:36px;position:relative;z-index:6}
+  .mini-card{max-width:340px}
+  .mini-card .thumb{position:relative;border:2px solid var(--line);overflow:hidden}
+  .mini-card img{width:100%;height:190px;object-fit:cover}
+  .mini-card .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+  .mini-card .play span{width:56px;height:56px;border-radius:50%;background:var(--red);color:#fff;display:flex;align-items:center;justify-content:center;font-size:19px;box-shadow:0 12px 26px rgba(0,0,0,.35)}
+  .mini-card .cap{font-family:'Caveat',cursive;font-size:21px;font-weight:700;margin-top:9px;transform:rotate(-1.5deg)}
+  .band-text{max-width:430px;justify-self:end}
+  .band-text h3{font-family:'Anton',sans-serif;font-size:21px;letter-spacing:.6px;margin-bottom:10px;text-transform:uppercase}
+  .band-text p{font-size:14.5px;color:#3d362b;margin-bottom:12px}
+  .band-text p b{color:var(--ink)}
 
-  .reveal{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}
+  /* ---------- style splatters ---------- */
+  .style-sec{padding:40px 20px 90px;position:relative;min-height:640px}
+  .splat{position:absolute;width:290px;max-width:74vw;padding:52px 44px 46px;color:#fff;text-align:center}
+  .splat svg{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+  .splat h4{font-family:'Anton',sans-serif;font-size:16.5px;letter-spacing:1px;margin-bottom:7px}
+  .splat p{font-size:12.5px;line-height:1.5;color:rgba(255,255,255,.92)}
+  .splat.s1{left:2%;top:10px;transform:rotate(-4deg)}
+  .splat.s2{left:9%;top:320px;transform:rotate(3deg)}
+  .splat.s3{right:2%;top:190px;transform:rotate(-2deg)}
+
+  /* ---------- formats ---------- */
+  .formats{padding:80px 20px 30px;text-align:center;position:relative;z-index:6}
+  .formats .script{font-size:26px}
+  .formats h2{font-size:clamp(44px,8.5vw,96px);line-height:1}
+  .fmt-row{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:44px;align-items:end}
+  .fmt .fimg{border:2px solid var(--line);overflow:hidden;background:var(--cream2)}
+  .fmt img{width:100%;height:230px;object-fit:cover;transition:transform .5s}
+  .fmt:hover img{transform:scale(1.05)}
+  .fmt .fn{font-family:'Anton',sans-serif;font-size:15.5px;letter-spacing:.6px;margin-top:12px;text-transform:uppercase}
+  .fmt .fs{font-size:12.5px;color:var(--muted);font-weight:600}
+
+  /* ---------- closing ---------- */
+  .closing{padding:70px 20px 26px;display:grid;gap:26px;position:relative;z-index:6}
+  .closing .cimg{border:2px solid var(--line);overflow:hidden}
+  .closing .cimg img{width:100%;height:100%;object-fit:cover;min-height:260px}
+  .closing .script{font-size:26px}
+  .closing h2{font-size:clamp(36px,6vw,58px);line-height:1.02;margin:4px 0 14px}
+  .closing p{font-size:14.5px;color:#3d362b;max-width:460px;margin-bottom:20px}
+  .grey-btn{display:inline-block;background:var(--ink);color:var(--cream);font-family:'Anton',sans-serif;letter-spacing:1.5px;font-size:14px;padding:13px 26px}
+  .grey-btn:hover{background:var(--red)}
+  footer{margin-left:52px;border-top:2px solid var(--line);padding:22px 20px 30px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;font-size:13px;color:var(--muted);position:relative;z-index:6;background:var(--cream)}
+  footer .fw{font-family:'Anton',sans-serif;color:var(--red-deep);font-size:17px;letter-spacing:1px}
+  footer a{font-weight:600}
+  footer a:hover{color:var(--red)}
+
+  /* ---------- menu overlay ---------- */
+  #menu{position:fixed;inset:0;z-index:100;background:var(--cream);display:none;flex-direction:column;justify-content:center;padding:30px 34px 30px 86px}
+  #menu.open{display:flex}
+  #menu .close{align-self:flex-end;background:none;border:0;font-size:30px;cursor:pointer;position:absolute;top:18px;right:22px}
+  #menu a.mlink{font-family:'Anton',sans-serif;font-size:clamp(38px,8vw,64px);text-transform:uppercase;line-height:1.14;color:var(--ink)}
+  #menu a.mlink:hover{color:var(--red)}
+  #menu .msub{margin-top:22px;color:var(--muted);font-size:14px;font-weight:600}
+
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .6s ease,transform .6s ease}
   .reveal.in{opacity:1;transform:none}
 
   /* ---------- desktop ---------- */
   @media(min-width:900px){
-    .page{padding:18px 18px 0}
-    .hero{padding:26px 44px 0;border-radius:34px}
-    .nav-links{display:flex}
-    .hero-grid{display:grid;grid-template-columns:1.25fr .75fr;min-height:430px;margin-top:30px}
-    .hero-copy h1{font-size:104px}
-    .hero-copy .hey{font-size:19px}
-    .hero-side{align-self:center;margin-top:0;justify-self:end;padding-bottom:56px}
-    .hero-side .big{font-size:23px}
-    .hero-img{position:absolute;z-index:2;right:16%;bottom:0;width:400px;height:480px;margin:0}
-    .hero-img img{object-position:center 18%}
-    .skills-row{grid-template-columns:repeat(4,1fr);padding:24px 0 30px}
-    .skill .nm{font-size:15.5px}
-    .about-grid{grid-template-columns:1.1fr .9fr;gap:60px}
-    .about-grid h2{font-size:52px}
-    .about-side p{font-size:21px}
-    .stats{grid-template-columns:repeat(4,1fr)}
-    .cards{grid-template-columns:repeat(3,1fr)}
-    .pcard .pimg{height:330px}
-    section.block{padding:76px 6px 12px}
-    .cta-panel{padding:64px 30px}
-    .cta-panel h2{font-size:46px}
+    .hero{padding-top:130px}
+    .hero-lower{grid-template-columns:1fr 1fr;align-items:start}
+    .specbox{justify-self:end}
+    .band-grid{grid-template-columns:1fr 1fr}
+    .fmt-row{grid-template-columns:repeat(4,1fr)}
+    .fmt img{height:270px}
+    .closing{grid-template-columns:1.05fr .95fr;align-items:center}
+    .style-sec{min-height:600px}
+  }
+  @media(max-width:899px){
+    #product{top:47%;width:min(196px,52vw)}
+    #product .stamp{width:70px;height:70px;top:-26px;right:-20px;font-size:7.5px}
+    #product .stamp b{font-size:11px}
+    .hero{padding-top:96px}
+    .band-text{justify-self:start}
+    .splat.s2{top:350px}
+    .splat.s3{top:640px}
+    .style-sec{min-height:960px}
   }
 </style>
 </head>
 <body>
-<div class="page">
+
+<div class="rail">
+  <button id="menuBtn" aria-label="Open menu">☰</button>
+  <button onclick="document.getElementById('formats').scrollIntoView({behavior:'smooth'})" aria-label="Jump to formats">⌕</button>
+  <div class="rv">Unlived Lives — Est. 2026</div>
+</div>
+
+<div class="topbar">
+  <a class="wordmark" href="#top">FARMAN<small>CREATOR&nbsp;CO.</small></a>
+  <a class="buy-btn" href="https://www.youtube.com/@unlivedlives-b1v?sub_confirmation=1" target="_blank" rel="noopener">SUBSCRIBE</a>
+</div>
+
+<div id="product" aria-hidden="true">
+  <div class="poster"><img src="assets/hero.jpg" alt=""></div>
+  <div class="stamp"><span>FARMAN</span><b>ORIGINAL</b><span>EST. 2026</span></div>
+</div>
+
+<main id="top">
 
   <!-- HERO -->
-  <div class="hero" id="home">
-    <nav class="nav">
-      <a class="logo" href="#home">Farman<span>.</span></a>
-      <div class="nav-links">
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
+  <section class="hero">
+    <div class="giant mega">Unlimited<br>Stories</div>
+    <div class="hero-lower">
+      <div class="hero-left">
+        <span class="script">new worlds, weekly —</span>
+        <h2 class="mega-solid">Unlived<br>Lives</h2>
+        <p>Unlived Lives is a What If animated series brewed frame by frame since 2026. Every episode takes one impossible question — <i>what if you woke up in a world that isn't yours?</i> — and pours it into a story you can't stop watching. Big on the hook, smooth on the twist, with a finish that leaves you wanting one more sip.</p>
+        <a class="black-btn" href="https://www.youtube.com/@unlivedlives-b1v" target="_blank" rel="noopener">Watch Now</a>
       </div>
-      <a class="touch-btn" href="https://www.instagram.com/unlivedlivesofficial" target="_blank" rel="noopener">Get in touch <span class="arr">↗</span></a>
-    </nav>
-
-    <div class="hero-grid">
-      <div class="hero-copy">
-        <div class="hey">Hey, I'm Farman</div>
-        <h1>Content<br>Creator</h1>
-      </div>
-      <div class="hero-side">
-        <div class="big">Great stories should feel impossible to skip.</div>
-        <div class="small">From alternate worlds to sixty-second history — I build animated videos that people actually finish, and remember.</div>
-      </div>
-    </div>
-
-    <div class="hero-img"><img src="assets/hero.jpg" alt="A still from History in a Minute — the man who sold the Eiffel Tower"></div>
-
-    <div class="skills-row">
-      <div class="skill"><div class="no">01</div><div class="nm">What If Storytelling</div></div>
-      <div class="skill"><div class="no">02</div><div class="nm">2D Animation</div></div>
-      <div class="skill"><div class="no">03</div><div class="nm">Script &amp; Voice</div></div>
-      <div class="skill"><div class="no">04</div><div class="nm">Editing &amp; Strategy</div></div>
-    </div>
-  </div>
-
-  <!-- TRUSTED -->
-  <div class="trusted">
-    <div class="trow">
-      <div class="tlabel">Channels &amp; series I've built from zero</div>
-      <div class="brand-mark"><span class="shape"><span class="c1"></span></span>Unlived Lives</div>
-      <div class="brand-mark"><span class="shape"><span class="c2"></span></span>History in a Minute</div>
-      <div class="brand-mark"><span class="shape"><span class="c3"></span></span>48 Laws Daily</div>
-      <div class="brand-mark"><span class="shape"><span class="c4"></span></span>What If Series</div>
-    </div>
-  </div>
-
-  <!-- ABOUT -->
-  <section class="block" id="about">
-    <div class="kicker">Behind the Videos</div>
-    <div class="about-grid">
-      <h2>Shaping Stories That Make People Stop Scrolling</h2>
-      <div class="about-side">
-        <p>I'm a video creator and animator from Pakistan, focused on one thing — turning curiosity into watch time with stories built frame by frame.</p>
-        <div class="sub">Every video starts as a question nobody can resist clicking. Then it's script, storyboard, animation and sound — the whole pipeline, run by one obsessed person.</div>
-        <a class="touch-btn" href="https://www.instagram.com/unlivedlivesofficial" target="_blank" rel="noopener">Let's build something <span class="arr">↗</span></a>
-      </div>
-    </div>
-    <div class="stats">
-      <div class="stat reveal"><div class="n"><span data-count="2">0</span></div><div class="l">YouTube channels run end-to-end</div></div>
-      <div class="stat reveal"><div class="n"><span data-count="65">0</span><em>+</em></div><div class="l">Videos published on Unlived Lives</div></div>
-      <div class="stat reveal"><div class="n"><span data-count="100">0</span><em>+</em></div><div class="l">Animated videos produced in total</div></div>
-      <div class="stat reveal"><div class="n"><span data-count="3">0</span></div><div class="l">Original series formats created</div></div>
-    </div>
-  </section>
-
-  <!-- PROJECTS -->
-  <section class="block" id="projects">
-    <div class="kicker">Selected Work</div>
-    <h2 style="font-size:34px;font-weight:800;margin-bottom:26px">The Projects</h2>
-    <div class="cards">
-      <a class="pcard reveal" href="https://www.youtube.com/@unlivedlives-b1v" target="_blank" rel="noopener">
-        <div class="pimg"><img src="assets/unlived-card.jpg" alt="Unlived Lives — What If animated series still"></div>
-        <div class="pbody"><div><h3>Unlived Lives</h3><div class="pt">What If animated series · YouTube</div></div><span class="parr">→</span></div>
-      </a>
-      <a class="pcard reveal" href="https://www.youtube.com/@HistoryInAMinute-i3w" target="_blank" rel="noopener">
-        <div class="pimg"><img src="assets/history-card.jpg" alt="History in a Minute — animated history Shorts still"></div>
-        <div class="pbody"><div><h3>History in a Minute</h3><div class="pt">True history, animated in 60 seconds</div></div><span class="parr">→</span></div>
-      </a>
-      <div class="pcard reveal">
-        <div class="pimg"><img src="assets/booklesson.jpg" alt="48 Laws Daily — stick-figure law explainer still"></div>
-        <div class="pbody"><div><h3>48 Laws Daily</h3><div class="pt">Power &amp; strategy lessons, in action</div></div><span class="parr">→</span></div>
+      <div class="specbox">
+        <div class="spec"><div class="sv">65+</div><div><div class="sl">Videos · Published</div><div class="sd">Long-form What If episodes released on the channel, with more fermenting. <a href="https://www.youtube.com/@unlivedlives-b1v" target="_blank" rel="noopener">READ MORE</a></div></div></div>
+        <div class="spec"><div class="sv">100+</div><div><div class="sl">Animations · Produced</div><div class="sd">Across two channels and three original series — every frame drawn, timed and voiced in-house. <a href="#formats">READ MORE</a></div></div></div>
+        <div class="spec"><div class="sv">02</div><div><div class="sl">Channels · Running</div><div class="sd">Unlived Lives for What If worlds, History in a Minute for sixty-second true stories. <a href="#closing">READ MORE</a></div></div></div>
       </div>
     </div>
   </section>
 
-  <!-- SERVICES -->
-  <section class="block" id="services">
-    <div class="kicker">What I Do</div>
-    <h2 style="font-size:34px;font-weight:800;margin-bottom:26px">One Creator, Full Pipeline</h2>
-    <div class="svc-row reveal"><div><span class="sn">#01</span><h3>Concept &amp; Scriptwriting</h3></div><p>Hooks engineered in the first two seconds, twists placed where retention peaks, endings that loop.</p><span class="sarr">↗</span></div>
-    <div class="svc-row reveal"><div><span class="sn">#02</span><h3>2D Animation</h3></div><p>Frame-by-frame animated stories — characters, worlds and scenes built from scratch in code and canvas.</p><span class="sarr">↗</span></div>
-    <div class="svc-row reveal"><div><span class="sn">#03</span><h3>Voice &amp; Sound</h3></div><p>Narration, pacing and sound design synced to the exact frame — because retention lives in the ears too.</p><span class="sarr">↗</span></div>
-    <div class="svc-row reveal"><div><span class="sn">#04</span><h3>Channel Strategy</h3></div><p>Topic research, saturation checks and retention analysis — deciding what to make before making it.</p><span class="sarr">↗</span></div>
+  <!-- STORYFEELS -->
+  <section class="band" id="story">
+    <div class="giant mega">Storyfeels</div>
+    <div class="band-grid">
+      <div class="mini-card reveal">
+        <a href="https://www.youtube.com/@unlivedlives-b1v" target="_blank" rel="noopener">
+          <div class="thumb"><img src="assets/unlived-card.jpg" alt="Unlived Lives episode still"><div class="play"><span>▶</span></div></div>
+        </a>
+        <div class="cap">Hear it from the creator himself —</div>
+      </div>
+      <div class="band-text reveal">
+        <h3>The Taste</h3>
+        <p>A well-rounded, highly watchable story packed with <b>"what-if" hooks</b> and rounded out with a smooth twist. The taste is a clean mix of curiosity, tension and payoff. Every episode has a bright opening, a long-lasting question, a full-bodied middle, and a nice sharp ending. <b>Pairs with</b> late-night binges, heavy curiosity and long comments sections.</p>
+        <h3>Style</h3>
+        <p>In the world of What If videos, this channel is a bit of a rare gem. We've been called easy (to binge). But don't let the label fool you — this is animation with more personality than a monk on a deadline. Proudly brewed year-round for story newbies and lifelong lore fans both.</p>
+      </div>
+    </div>
   </section>
 
-  <!-- CTA -->
-  <div class="cta-panel reveal">
-    <h2>Have a story that<br>needs telling?</h2>
-    <p>Collaborations, commissions and channel ideas — my inbox is open. Let's make something people can't skip.</p>
-    <a class="touch-btn" href="https://www.instagram.com/unlivedlivesofficial" target="_blank" rel="noopener">Get in touch <span class="arr">↗</span></a>
-  </div>
-
-  <footer>
-    <div class="fl">Farman Shah</div>
-    <div class="socials">
-      <a href="https://www.youtube.com/@unlivedlives-b1v" target="_blank" rel="noopener">Unlived Lives</a>
-      <a href="https://www.youtube.com/@HistoryInAMinute-i3w" target="_blank" rel="noopener">History in a Minute</a>
-      <a href="https://www.instagram.com/unlivedlivesofficial" target="_blank" rel="noopener">Instagram</a>
+  <!-- STYLE -->
+  <section class="style-sec" id="style">
+    <div class="splat s1 reveal">
+      <svg viewBox="0 0 200 200" preserveAspectRatio="none"><path fill="#b3232a" d="M100 4c14 8 30-2 44 6s16 22 28 30 26 10 24 26-16 24-14 40 12 28 2 40-24 12-34 24-28 18-44 12-24-16-38-18-30 2-38-12-6-26-16-36S2 88 8 72 22 54 28 34 42 22 54 6 66-4 84 0z"/></svg>
+      <h4>HOOKS — FIRST 2 SECONDS</h4>
+      <p>The use of old-school curiosity. A question so sharp it brings a jolt of energy that is both bright and deep…</p>
     </div>
-    <div>© 2026 · Pakistan</div>
-  </footer>
+    <div class="splat s2 reveal">
+      <svg viewBox="0 0 200 200" preserveAspectRatio="none"><path fill="#b3232a" d="M100 4c14 8 30-2 44 6s16 22 28 30 26 10 24 26-16 24-14 40 12 28 2 40-24 12-34 24-28 18-44 12-24-16-38-18-30 2-38-12-6-26-16-36S2 88 8 72 22 54 28 34 42 22 54 6 66-4 84 0z"/></svg>
+      <h4>TWISTS — AT 80%</h4>
+      <p>The twist, from the story, brings balance to the curiosity and stakes that dominate the episode, grounding it and making you want to take another sip…</p>
+    </div>
+    <div class="splat s3 reveal">
+      <svg viewBox="0 0 200 200" preserveAspectRatio="none"><path fill="#17130e" d="M100 4c14 8 30-2 44 6s16 22 28 30 26 10 24 26-16 24-14 40 12 28 2 40-24 12-34 24-28 18-44 12-24-16-38-18-30 2-38-12-6-26-16-36S2 88 8 72 22 54 28 34 42 22 54 6 66-4 84 0z"/></svg>
+      <h4>LOOPS — THE FINISH</h4>
+      <p>The use of a closing line brings a depth of flavour to the video. While our normal ending ties the story up clean, the loop line brings a deeper hit of meaning — and supplies the beautiful replay.</p>
+    </div>
+  </section>
+
+  <!-- FORMATS -->
+  <section class="formats" id="formats">
+    <div class="script">Availability:</div>
+    <h2 class="mega-solid">Always On</h2>
+    <div class="fmt-row">
+      <div class="fmt reveal"><div class="fimg"><img src="assets/unlived-card.jpg" alt="What If long-form series"></div><div class="fn">What If Series</div><div class="fs">LONG-FORM · FLAGSHIP</div></div>
+      <div class="fmt reveal"><div class="fimg"><img src="assets/history-card.jpg" alt="History in a Minute Shorts"></div><div class="fn">History Shorts</div><div class="fs">60 SECONDS · DAILY ENERGY</div></div>
+      <div class="fmt reveal"><div class="fimg"><img src="assets/booklesson.jpg" alt="48 Laws daily lessons"></div><div class="fn">Daily Lessons</div><div class="fs">48 LAWS · IN ACTION</div></div>
+      <div class="fmt reveal"><div class="fimg"><img src="assets/hero.jpg" alt="Original animated stories"></div><div class="fn">Original Stories</div><div class="fs">ANIMATED · FRAME BY FRAME</div></div>
+    </div>
+  </section>
+
+  <!-- CLOSING -->
+  <section class="closing" id="closing">
+    <div class="cimg reveal"><img src="assets/booklesson.jpg" alt="Stick-figure lesson still from 48 Laws Daily"></div>
+    <div class="reveal">
+      <div class="script">The craft —</div>
+      <h2 class="mega-solid">Videos Speak.<br>Comments Rumble.</h2>
+      <p>Every frame on this page came out of one small studio and one stubborn rule: no lazy shortcuts. Scripts are researched, topics are checked for saturation, and characters stand where physics says they should. That's the whole recipe — curiosity, craft, and respect for the viewer's minute.</p>
+      <a class="grey-btn" href="https://www.youtube.com/@HistoryInAMinute-i3w" target="_blank" rel="noopener">Read More</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="fw">FARMAN</div>
+  <div>
+    <a href="https://www.youtube.com/@unlivedlives-b1v" target="_blank" rel="noopener">Unlived Lives</a> ·
+    <a href="https://www.youtube.com/@HistoryInAMinute-i3w" target="_blank" rel="noopener">History in a Minute</a> ·
+    <a href="https://www.instagram.com/unlivedlivesofficial" target="_blank" rel="noopener">Instagram</a>
+  </div>
+  <div>© 2026 Farman Shah · Brewed in Pakistan</div>
+</footer>
+
+<div id="menu" aria-hidden="true">
+  <button class="close" id="menuClose" aria-label="Close menu">✕</button>
+  <a class="mlink" href="#top">Home</a>
+  <a class="mlink" href="#story">Storyfeels</a>
+  <a class="mlink" href="#style">The Style</a>
+  <a class="mlink" href="#formats">Always On</a>
+  <a class="mlink" href="#closing">The Craft</a>
+  <div class="msub">FARMAN — CREATOR CO. · UNLIMITED STORIES, BREWED FRAME BY FRAME</div>
 </div>
 
 <script>
-var cio=new IntersectionObserver(function(es){es.forEach(function(e){
-  if(!e.isIntersecting)return;cio.unobserve(e.target);
-  var end=+e.target.dataset.count,t0=null;
-  function tick(ts){if(!t0)t0=ts;var p=Math.min((ts-t0)/1300,1);e.target.textContent=Math.round(end*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(tick);}
-  requestAnimationFrame(tick);
-})},{threshold:.5});
-document.querySelectorAll('[data-count]').forEach(function(el){cio.observe(el)});
-var rio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');rio.unobserve(e.target);}})},{threshold:.1});
+/* menu */
+var menu=document.getElementById('menu');
+document.getElementById('menuBtn').addEventListener('click',function(){menu.classList.add('open');menu.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';});
+function closeMenu(){menu.classList.remove('open');menu.setAttribute('aria-hidden','true');document.body.style.overflow='';}
+document.getElementById('menuClose').addEventListener('click',closeMenu);
+menu.querySelectorAll('a.mlink').forEach(function(a){a.addEventListener('click',closeMenu)});
+
+/* fixed product: tilt with scroll, retire at the formats section */
+var prod=document.getElementById('product'),fmt=document.getElementById('formats'),ticking=false;
+function onScroll(){
+  var y=scrollY,h=document.documentElement.scrollHeight-innerHeight,p=h>0?y/h:0;
+  var rot=-5+p*260;
+  prod.style.transform='translate(-50%,-50%) rotate('+rot.toFixed(1)+'deg)';
+  var r=fmt.getBoundingClientRect();
+  prod.classList.toggle('gone',r.top<innerHeight*0.55);
+  ticking=false;
+}
+addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(onScroll);}},{passive:true});
+onScroll();
+
+/* reveal */
+var rio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');rio.unobserve(e.target);}})},{threshold:.12});
 document.querySelectorAll('.reveal').forEach(function(el){rio.observe(el)});
 </script>
 </body>
