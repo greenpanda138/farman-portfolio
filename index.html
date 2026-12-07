@@ -3,77 +3,86 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>FARMAN — Unlimited Stories | Unlived Lives</title>
-<meta name="description" content="Farman Shah — creator of Unlived Lives. Unlimited stories: What If animated videos, 60-second history and daily lessons in power. Brewed frame by frame in Pakistan.">
+<title>FARMAN — Unlimited Stories | Web Developer, Designer, Ads & Video</title>
+<meta name="description" content="Farman Shah — web developer, graphic designer, Meta ads expert, video editor and animator. Creator of Unlived Lives. Websites built & live on GitHub; stories brewed frame by frame in Pakistan.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600;700&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root{
-    --cream:#f2ecdc;
-    --cream2:#ece4cf;
-    --ink:#17130e;
-    --red:#b3232a;
+    --bg:#171209;
+    --bg2:#1f1810;
+    --cream:#f0e7d0;
+    --cream-dim:#cfc3a6;
+    --ink:#171208;
+    --red:#c1272d;
+    --red-bright:#e2484f;
     --red-deep:#8e1a20;
-    --brown:#5a3a22;
-    --muted:#6d6353;
-    --line:#17130e;
+    --muted:#a99c80;
+    --line:rgba(240,231,208,.9);
+    --line-soft:rgba(240,231,208,.22);
   }
   *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   html{scroll-behavior:smooth}
-  body{font-family:'Archivo',Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55;overflow-x:hidden}
-  body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:1;opacity:.5;
-    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E")}
+  body{font-family:'Archivo',Arial,sans-serif;background:var(--bg);color:var(--cream);line-height:1.55;overflow-x:hidden}
+  body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:1;opacity:.35;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .04 0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E")}
   img{display:block;max-width:100%}
   a{color:inherit;text-decoration:none}
   .anton{font-family:'Anton',Impact,sans-serif;font-weight:400;text-transform:uppercase}
-  .script{font-family:'Caveat',cursive;font-weight:700}
+  .script{font-family:'Caveat',cursive;font-weight:700;color:var(--cream)}
 
-  /* distressed red display type */
   .mega{
-    font-family:'Anton',Impact,sans-serif;text-transform:uppercase;color:var(--red);
-    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='d'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.55' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .16 0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23d)'/%3E%3C/svg%3E"),linear-gradient(var(--red),var(--red));
+    font-family:'Anton',Impact,sans-serif;text-transform:uppercase;color:var(--red-bright);
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='d'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.55' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23d)'/%3E%3C/svg%3E"),linear-gradient(var(--red-bright),var(--red));
     -webkit-background-clip:text;background-clip:text;
   }
-  .mega-solid{font-family:'Anton',Impact,sans-serif;text-transform:uppercase;color:var(--ink)}
+  .mega-solid{font-family:'Anton',Impact,sans-serif;text-transform:uppercase;color:var(--cream)}
 
-  /* ---------- left rail + top bar ---------- */
-  .rail{position:fixed;left:0;top:0;bottom:0;width:52px;border-right:2px solid var(--line);z-index:60;display:flex;flex-direction:column;align-items:center;padding-top:16px;gap:22px;background:var(--cream)}
-  .rail button{background:none;border:0;font-size:19px;cursor:pointer;color:var(--ink);line-height:1}
+  /* ---------- rail + topbar ---------- */
+  .rail{position:fixed;left:0;top:0;bottom:0;width:52px;border-right:2px solid var(--line);z-index:60;display:flex;flex-direction:column;align-items:center;padding-top:16px;gap:22px;background:var(--bg)}
+  .rail button{background:none;border:0;font-size:19px;cursor:pointer;color:var(--cream);line-height:1}
   .rail .rv{writing-mode:vertical-rl;font-size:11px;font-weight:700;letter-spacing:3px;color:var(--muted);margin-top:auto;margin-bottom:18px;text-transform:uppercase}
   .topbar{position:fixed;top:0;left:52px;right:0;z-index:55;display:flex;justify-content:space-between;align-items:flex-start;padding:16px 18px 0;pointer-events:none}
   .topbar>*{pointer-events:auto}
-  .wordmark{font-family:'Anton',Impact,sans-serif;font-size:24px;letter-spacing:1px;color:var(--red-deep);line-height:1}
-  .wordmark small{display:block;font-family:'Archivo',sans-serif;font-size:9.5px;font-weight:700;letter-spacing:4.5px;color:var(--ink);margin-top:2px}
-  .buy-btn{background:var(--red);color:#fff;font-family:'Anton',Impact,sans-serif;letter-spacing:1.5px;font-size:14.5px;padding:13px 24px;border:0;cursor:pointer;box-shadow:0 10px 24px rgba(179,35,42,.35);transition:transform .15s,background .2s}
-  .buy-btn:hover{background:var(--red-deep)}
+  .wordmark{font-family:'Anton',Impact,sans-serif;font-size:24px;letter-spacing:1px;color:var(--red-bright);line-height:1;text-shadow:0 4px 18px rgba(0,0,0,.6)}
+  .wordmark small{display:block;font-family:'Archivo',sans-serif;font-size:9.5px;font-weight:700;letter-spacing:4.5px;color:var(--cream);margin-top:2px}
+  .buy-btn{background:var(--red);color:#fff;font-family:'Anton',Impact,sans-serif;letter-spacing:1.5px;font-size:14.5px;padding:13px 24px;border:0;cursor:pointer;box-shadow:0 10px 24px rgba(0,0,0,.5);transition:transform .15s,background .2s}
+  .buy-btn:hover{background:var(--red-bright)}
   .buy-btn:active{transform:scale(.96)}
 
   main{margin-left:52px;position:relative;z-index:2}
 
   /* ---------- fixed product ---------- */
-  #product{position:fixed;left:50%;top:54%;width:min(272px,58vw);z-index:20;transform:translate(-50%,-50%) rotate(-5deg);pointer-events:none;transition:opacity .4s ease;filter:drop-shadow(0 34px 34px rgba(60,30,5,.35))}
-  #product .poster{border-radius:6px;overflow:hidden;border:1px solid rgba(23,19,14,.25)}
+  #product{position:fixed;left:50%;top:54%;width:min(272px,58vw);z-index:20;transform:translate(-50%,-50%) rotate(-5deg);pointer-events:none;transition:opacity .4s ease;filter:drop-shadow(0 34px 34px rgba(0,0,0,.65))}
+  #product .poster{border-radius:6px;overflow:hidden;border:1px solid rgba(240,231,208,.35)}
   #product img{width:100%;height:auto}
-  #product .stamp{position:absolute;top:-34px;right:-30px;width:86px;height:86px;border:2.5px solid var(--ink);border-radius:50%;background:var(--cream);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-size:8.5px;font-weight:700;letter-spacing:1.2px;line-height:1.5;transform:rotate(12deg);padding:8px}
+  #product .stamp{position:absolute;top:-34px;right:-30px;width:86px;height:86px;border:2.5px solid var(--ink);border-radius:50%;background:var(--cream);color:var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-size:8.5px;font-weight:700;letter-spacing:1.2px;line-height:1.5;transform:rotate(12deg);padding:8px}
   #product .stamp b{font-family:'Anton',sans-serif;font-size:12.5px;letter-spacing:.5px}
   #product.gone{opacity:0}
 
   /* ---------- hero ---------- */
-  .hero{min-height:100svh;position:relative;padding:110px 20px 60px;display:flex;flex-direction:column;justify-content:center}
+  .hero{min-height:100svh;position:relative;padding:110px 20px 56px;display:flex;flex-direction:column;justify-content:center}
   .hero .giant{font-size:clamp(58px,13.5vw,168px);line-height:.94;text-align:center;letter-spacing:.5px}
   .hero-lower{display:grid;gap:26px;margin-top:44px;position:relative;z-index:6}
   .hero-left .script{font-size:27px;transform:rotate(-2deg);display:inline-block}
   .hero-left h2{font-size:clamp(38px,6vw,64px);line-height:.98;margin:4px 0 14px}
-  .hero-left p{font-size:14.5px;color:#3d362b;max-width:400px}
-  .black-btn{display:inline-block;margin-top:18px;background:var(--ink);color:var(--cream);font-family:'Anton',sans-serif;letter-spacing:1.5px;font-size:14px;padding:13px 26px;transition:.2s}
-  .black-btn:hover{background:var(--red)}
-  .specbox{border:2px solid var(--line);padding:18px 20px;background:rgba(242,236,220,.85);max-width:400px}
-  .spec{display:flex;gap:16px;padding:11px 0;border-bottom:1px solid rgba(23,19,14,.25);align-items:flex-start}
+  .hero-left p{font-size:14.5px;color:var(--cream-dim);max-width:400px}
+  .black-btn{display:inline-block;margin-top:18px;background:var(--cream);color:var(--ink);font-family:'Anton',sans-serif;letter-spacing:1.5px;font-size:14px;padding:13px 26px;transition:.2s}
+  .black-btn:hover{background:var(--red);color:#fff}
+  .specbox{border:2px solid var(--line);padding:18px 20px;background:rgba(23,18,9,.88);max-width:400px}
+  .spec{display:flex;gap:16px;padding:11px 0;border-bottom:1px solid var(--line-soft);align-items:flex-start}
   .spec:last-child{border-bottom:0}
-  .spec .sv{font-family:'Anton',sans-serif;font-size:33px;line-height:1;min-width:96px}
+  .spec .sv{font-family:'Anton',sans-serif;font-size:33px;line-height:1;min-width:96px;color:var(--cream)}
   .spec .sl{font-size:11px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase}
   .spec .sd{font-size:12.5px;color:var(--muted);margin-top:2px}
-  .spec .sd a{font-weight:700;text-decoration:underline;text-underline-offset:3px}
+  .spec .sd a{font-weight:700;color:var(--cream);text-decoration:underline;text-underline-offset:3px}
+
+  /* ---------- roles marquee ---------- */
+  .marquee{border-top:2px solid var(--line);border-bottom:2px solid var(--line);overflow:hidden;padding:13px 0;position:relative;z-index:6;background:var(--bg)}
+  .marquee-track{display:flex;width:max-content;animation:mq 26s linear infinite}
+  .marquee-track span{font-family:'Anton',sans-serif;font-size:17px;letter-spacing:2px;text-transform:uppercase;padding:0 18px;white-space:nowrap}
+  .marquee-track span i{font-style:normal;color:var(--red-bright);padding-left:36px}
+  @keyframes mq{to{transform:translateX(-50%)}}
 
   /* ---------- storyfeels ---------- */
   .band{padding:70px 20px 30px;position:relative}
@@ -83,12 +92,12 @@
   .mini-card .thumb{position:relative;border:2px solid var(--line);overflow:hidden}
   .mini-card img{width:100%;height:190px;object-fit:cover}
   .mini-card .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
-  .mini-card .play span{width:56px;height:56px;border-radius:50%;background:var(--red);color:#fff;display:flex;align-items:center;justify-content:center;font-size:19px;box-shadow:0 12px 26px rgba(0,0,0,.35)}
+  .mini-card .play span{width:56px;height:56px;border-radius:50%;background:var(--red);color:#fff;display:flex;align-items:center;justify-content:center;font-size:19px;box-shadow:0 12px 26px rgba(0,0,0,.5)}
   .mini-card .cap{font-family:'Caveat',cursive;font-size:21px;font-weight:700;margin-top:9px;transform:rotate(-1.5deg)}
   .band-text{max-width:430px;justify-self:end}
   .band-text h3{font-family:'Anton',sans-serif;font-size:21px;letter-spacing:.6px;margin-bottom:10px;text-transform:uppercase}
-  .band-text p{font-size:14.5px;color:#3d362b;margin-bottom:12px}
-  .band-text p b{color:var(--ink)}
+  .band-text p{font-size:14.5px;color:var(--cream-dim);margin-bottom:12px}
+  .band-text p b{color:var(--cream)}
 
   /* ---------- style splatters ---------- */
   .style-sec{padding:40px 20px 90px;position:relative;min-height:640px}
@@ -96,6 +105,8 @@
   .splat svg{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
   .splat h4{font-family:'Anton',sans-serif;font-size:16.5px;letter-spacing:1px;margin-bottom:7px}
   .splat p{font-size:12.5px;line-height:1.5;color:rgba(255,255,255,.92)}
+  .splat.light{color:var(--ink)}
+  .splat.light p{color:rgba(23,18,8,.85)}
   .splat.s1{left:2%;top:10px;transform:rotate(-4deg)}
   .splat.s2{left:9%;top:320px;transform:rotate(3deg)}
   .splat.s3{right:2%;top:190px;transform:rotate(-2deg)}
@@ -105,11 +116,38 @@
   .formats .script{font-size:26px}
   .formats h2{font-size:clamp(44px,8.5vw,96px);line-height:1}
   .fmt-row{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:44px;align-items:end}
-  .fmt .fimg{border:2px solid var(--line);overflow:hidden;background:var(--cream2)}
+  .fmt .fimg{border:2px solid var(--line);overflow:hidden;background:var(--bg2)}
   .fmt img{width:100%;height:230px;object-fit:cover;transition:transform .5s}
   .fmt:hover img{transform:scale(1.05)}
   .fmt .fn{font-family:'Anton',sans-serif;font-size:15.5px;letter-spacing:.6px;margin-top:12px;text-transform:uppercase}
   .fmt .fs{font-size:12.5px;color:var(--muted);font-weight:600}
+
+  /* ---------- the full menu (roles) ---------- */
+  .menu-sec{padding:80px 20px 10px;position:relative;z-index:6}
+  .menu-sec .script{font-size:26px}
+  .menu-sec>h2{font-size:clamp(44px,8.5vw,96px);line-height:1;margin-bottom:34px}
+  .role{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;padding:22px 2px;border-top:1.5px solid var(--line-soft);align-items:baseline}
+  .role:last-of-type{border-bottom:1.5px solid var(--line-soft)}
+  .role .rn{font-family:'Anton',sans-serif;color:var(--red-bright);font-size:15px}
+  .role h3{font-family:'Anton',sans-serif;font-size:clamp(22px,3.6vw,32px);letter-spacing:.6px;text-transform:uppercase}
+  .role p{grid-column:2;color:var(--muted);font-size:14px;max-width:560px}
+  .role p b{color:var(--cream-dim)}
+
+  /* ---------- websites ---------- */
+  .sites-sec{padding:80px 20px 10px;position:relative;z-index:6}
+  .sites-sec .script{font-size:26px}
+  .sites-sec>h2{font-size:clamp(44px,8.5vw,96px);line-height:1}
+  .sites-grid{display:grid;gap:16px;margin-top:40px}
+  .site-card{border:2px solid var(--line);padding:22px;background:var(--bg2);transition:transform .2s,box-shadow .2s}
+  .site-card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(0,0,0,.5)}
+  .site-card .sk{font-size:10.5px;font-weight:700;letter-spacing:2.2px;color:var(--red-bright);text-transform:uppercase}
+  .site-card h3{font-family:'Anton',sans-serif;font-size:21px;letter-spacing:.5px;margin:7px 0 6px;text-transform:uppercase;line-height:1.15}
+  .site-card p{font-size:13.5px;color:var(--muted);margin-bottom:16px}
+  .site-card .links{display:flex;gap:20px;font-family:'Anton',sans-serif;font-size:13px;letter-spacing:1.2px}
+  .site-card .links a.v{color:var(--red-bright)}
+  .site-card .links a:hover{text-decoration:underline;text-underline-offset:4px}
+  .gh-btn{display:inline-block;margin-top:28px;background:var(--red);color:#fff;font-family:'Anton',sans-serif;letter-spacing:1.5px;font-size:14px;padding:14px 28px;transition:.2s}
+  .gh-btn:hover{background:var(--red-bright)}
 
   /* ---------- closing ---------- */
   .closing{padding:70px 20px 26px;display:grid;gap:26px;position:relative;z-index:6}
@@ -117,26 +155,25 @@
   .closing .cimg img{width:100%;height:100%;object-fit:cover;min-height:260px}
   .closing .script{font-size:26px}
   .closing h2{font-size:clamp(36px,6vw,58px);line-height:1.02;margin:4px 0 14px}
-  .closing p{font-size:14.5px;color:#3d362b;max-width:460px;margin-bottom:20px}
-  .grey-btn{display:inline-block;background:var(--ink);color:var(--cream);font-family:'Anton',sans-serif;letter-spacing:1.5px;font-size:14px;padding:13px 26px}
-  .grey-btn:hover{background:var(--red)}
-  footer{margin-left:52px;border-top:2px solid var(--line);padding:22px 20px 30px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;font-size:13px;color:var(--muted);position:relative;z-index:6;background:var(--cream)}
-  footer .fw{font-family:'Anton',sans-serif;color:var(--red-deep);font-size:17px;letter-spacing:1px}
+  .closing p{font-size:14.5px;color:var(--cream-dim);max-width:460px;margin-bottom:20px}
+  .grey-btn{display:inline-block;background:var(--cream);color:var(--ink);font-family:'Anton',sans-serif;letter-spacing:1.5px;font-size:14px;padding:13px 26px}
+  .grey-btn:hover{background:var(--red);color:#fff}
+  footer{margin-left:52px;border-top:2px solid var(--line);padding:22px 20px 30px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;font-size:13px;color:var(--muted);position:relative;z-index:6;background:var(--bg)}
+  footer .fw{font-family:'Anton',sans-serif;color:var(--red-bright);font-size:17px;letter-spacing:1px}
   footer a{font-weight:600}
-  footer a:hover{color:var(--red)}
+  footer a:hover{color:var(--red-bright)}
 
   /* ---------- menu overlay ---------- */
-  #menu{position:fixed;inset:0;z-index:100;background:var(--cream);display:none;flex-direction:column;justify-content:center;padding:30px 34px 30px 86px}
+  #menu{position:fixed;inset:0;z-index:100;background:var(--bg);display:none;flex-direction:column;justify-content:center;padding:30px 34px 30px 86px}
   #menu.open{display:flex}
-  #menu .close{align-self:flex-end;background:none;border:0;font-size:30px;cursor:pointer;position:absolute;top:18px;right:22px}
-  #menu a.mlink{font-family:'Anton',sans-serif;font-size:clamp(38px,8vw,64px);text-transform:uppercase;line-height:1.14;color:var(--ink)}
-  #menu a.mlink:hover{color:var(--red)}
+  #menu .close{align-self:flex-end;background:none;border:0;font-size:30px;cursor:pointer;position:absolute;top:18px;right:22px;color:var(--cream)}
+  #menu a.mlink{font-family:'Anton',sans-serif;font-size:clamp(34px,7.4vw,58px);text-transform:uppercase;line-height:1.16;color:var(--cream)}
+  #menu a.mlink:hover{color:var(--red-bright)}
   #menu .msub{margin-top:22px;color:var(--muted);font-size:14px;font-weight:600}
 
   .reveal{opacity:0;transform:translateY(26px);transition:opacity .6s ease,transform .6s ease}
   .reveal.in{opacity:1;transform:none}
 
-  /* ---------- desktop ---------- */
   @media(min-width:900px){
     .hero{padding-top:130px}
     .hero-lower{grid-template-columns:1fr 1fr;align-items:start}
@@ -144,6 +181,9 @@
     .band-grid{grid-template-columns:1fr 1fr}
     .fmt-row{grid-template-columns:repeat(4,1fr)}
     .fmt img{height:270px}
+    .sites-grid{grid-template-columns:repeat(3,1fr)}
+    .role{grid-template-columns:70px 340px 1fr}
+    .role p{grid-column:3}
     .closing{grid-template-columns:1.05fr .95fr;align-items:center}
     .style-sec{min-height:600px}
   }
@@ -163,7 +203,7 @@
 
 <div class="rail">
   <button id="menuBtn" aria-label="Open menu">☰</button>
-  <button onclick="document.getElementById('formats').scrollIntoView({behavior:'smooth'})" aria-label="Jump to formats">⌕</button>
+  <button onclick="document.getElementById('websites').scrollIntoView({behavior:'smooth'})" aria-label="Jump to websites">⌕</button>
   <div class="rv">Unlived Lives — Est. 2026</div>
 </div>
 
@@ -192,10 +232,18 @@
       <div class="specbox">
         <div class="spec"><div class="sv">65+</div><div><div class="sl">Videos · Published</div><div class="sd">Long-form What If episodes released on the channel, with more fermenting. <a href="https://www.youtube.com/@unlivedlives-b1v" target="_blank" rel="noopener">READ MORE</a></div></div></div>
         <div class="spec"><div class="sv">100+</div><div><div class="sl">Animations · Produced</div><div class="sd">Across two channels and three original series — every frame drawn, timed and voiced in-house. <a href="#formats">READ MORE</a></div></div></div>
+        <div class="spec"><div class="sv">08</div><div><div class="sl">Websites · Live</div><div class="sd">Public projects on GitHub — business sites, portfolios and client work, all designed, built and shipped by hand. <a href="#websites">READ MORE</a></div></div></div>
         <div class="spec"><div class="sv">02</div><div><div class="sl">Channels · Running</div><div class="sd">Unlived Lives for What If worlds, History in a Minute for sixty-second true stories. <a href="#closing">READ MORE</a></div></div></div>
       </div>
     </div>
   </section>
+
+  <!-- ROLES MARQUEE -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track" id="mqTrack">
+      <span>Web Developer<i>✦</i></span><span>Graphic Designer<i>✦</i></span><span>Meta Ads Expert<i>✦</i></span><span>Video Editor<i>✦</i></span><span>2D Animator<i>✦</i></span><span>Content Creator<i>✦</i></span>
+    </div>
+  </div>
 
   <!-- STORYFEELS -->
   <section class="band" id="story">
@@ -228,8 +276,8 @@
       <h4>TWISTS — AT 80%</h4>
       <p>The twist, from the story, brings balance to the curiosity and stakes that dominate the episode, grounding it and making you want to take another sip…</p>
     </div>
-    <div class="splat s3 reveal">
-      <svg viewBox="0 0 200 200" preserveAspectRatio="none"><path fill="#17130e" d="M100 4c14 8 30-2 44 6s16 22 28 30 26 10 24 26-16 24-14 40 12 28 2 40-24 12-34 24-28 18-44 12-24-16-38-18-30 2-38-12-6-26-16-36S2 88 8 72 22 54 28 34 42 22 54 6 66-4 84 0z"/></svg>
+    <div class="splat s3 light reveal">
+      <svg viewBox="0 0 200 200" preserveAspectRatio="none"><path fill="#f0e7d0" d="M100 4c14 8 30-2 44 6s16 22 28 30 26 10 24 26-16 24-14 40 12 28 2 40-24 12-34 24-28 18-44 12-24-16-38-18-30 2-38-12-6-26-16-36S2 88 8 72 22 54 28 34 42 22 54 6 66-4 84 0z"/></svg>
       <h4>LOOPS — THE FINISH</h4>
       <p>The use of a closing line brings a depth of flavour to the video. While our normal ending ties the story up clean, the loop line brings a deeper hit of meaning — and supplies the beautiful replay.</p>
     </div>
@@ -247,13 +295,40 @@
     </div>
   </section>
 
+  <!-- THE FULL MENU -->
+  <section class="menu-sec" id="roles">
+    <div class="script">everything on the menu —</div>
+    <h2 class="mega-solid">The Full Menu</h2>
+    <div class="role reveal"><div class="rn">#01</div><h3>Web Developer</h3><p>Responsive, mobile-first websites designed, built and shipped live — <b>business sites, portfolios and full web apps</b>, from first sketch to a working link anyone can open.</p></div>
+    <div class="role reveal"><div class="rn">#02</div><h3>Graphic Designer</h3><p>Posters, thumbnails and brand visuals with a <b>dark, cinematic edge</b> — the kind of design that stops a scroll before a single word is read.</p></div>
+    <div class="role reveal"><div class="rn">#03</div><h3>Meta Ads Expert</h3><p>Facebook &amp; Instagram campaigns built end-to-end — <b>audiences, creatives, budgets and testing</b> — aimed at people who are actually ready to act.</p></div>
+    <div class="role reveal"><div class="rn">#04</div><h3>Video Editor</h3><p>Cuts paced for retention: <b>hooks up front, twists late, endings that loop</b>. Long-form, Shorts and clips — edited to be finished, not skipped.</p></div>
+    <div class="role reveal"><div class="rn">#05</div><h3>2D Animator</h3><p>Frame-by-frame animated stories — characters, worlds and scenes <b>built from scratch</b>, voiced and sound-designed in-house.</p></div>
+    <div class="role reveal"><div class="rn">#06</div><h3>YouTube Strategist</h3><p>Topic research, <b>saturation checks</b> and retention analysis — deciding what to make, and why it will work, before a single frame is drawn.</p></div>
+  </section>
+
+  <!-- WEBSITES -->
+  <section class="sites-sec" id="websites">
+    <div class="script">fresh from the workshop —</div>
+    <h2 class="mega-solid">On Tap: Websites</h2>
+    <div class="sites-grid">
+      <div class="site-card reveal"><div class="sk">Business · App-Style</div><h3>Innova Education Consultant</h3><p>Brand-level site for a study-abroad consultancy — lock-screen intro, dark mode, destination explorer and a 60-second eligibility quiz.</p><div class="links"><a class="v" href="https://greenpanda138.github.io/innova-education-consultant/" target="_blank" rel="noopener">Visit Site ↗</a><a href="https://github.com/greenpanda138/innova-education-consultant" target="_blank" rel="noopener">Code</a></div></div>
+      <div class="site-card reveal"><div class="sk">Business · Gen Z Mobile</div><h3>Innova — Mianwali Campus</h3><p>Campus site rebuilt mobile-first with a Gen Z look — swipeable destinations, marquee and a sticky call / WhatsApp bar.</p><div class="links"><a class="v" href="https://greenpanda138.github.io/innova-mianwali/" target="_blank" rel="noopener">Visit Site ↗</a><a href="https://github.com/greenpanda138/innova-mianwali" target="_blank" rel="noopener">Code</a></div></div>
+      <div class="site-card reveal"><div class="sk">Client Work · Portfolio</div><h3>Rohan Ali Khan</h3><p>Portfolio website for a brand identity &amp; visual designer — clean, gallery-led and built to let the work speak first.</p><div class="links"><a class="v" href="https://greenpanda138.github.io/rohan-ali-khan/" target="_blank" rel="noopener">Visit Site ↗</a><a href="https://github.com/greenpanda138/rohan-ali-khan" target="_blank" rel="noopener">Code</a></div></div>
+      <div class="site-card reveal"><div class="sk">Personal · Neon</div><h3>Farman Is Done</h3><p>My personal corner of the internet — flashy, high-tech and neon, built to show friends what I'm into.</p><div class="links"><a class="v" href="https://greenpanda138.github.io/farmanisdone/" target="_blank" rel="noopener">Visit Site ↗</a><a href="https://github.com/greenpanda138/farmanisdone" target="_blank" rel="noopener">Code</a></div></div>
+      <div class="site-card reveal"><div class="sk">Portfolio · V3</div><h3>Farman Shah V3</h3><p>Proof-first, performance-first portfolio build — every claim on the page backed by something real and checkable.</p><div class="links"><a class="v" href="https://greenpanda138.github.io/farman-shah-v3/" target="_blank" rel="noopener">Visit Site ↗</a><a href="https://github.com/greenpanda138/farman-shah-v3" target="_blank" rel="noopener">Code</a></div></div>
+      <div class="site-card reveal"><div class="sk">Portfolio · This Site</div><h3>Farman — Unlimited Stories</h3><p>The page you're reading: a retro-editorial portfolio with a poster that tilts as you scroll. Designed, coded and shipped by hand.</p><div class="links"><a class="v" href="https://greenpanda138.github.io/farman-portfolio/" target="_blank" rel="noopener">Visit Site ↗</a><a href="https://github.com/greenpanda138/farman-portfolio" target="_blank" rel="noopener">Code</a></div></div>
+    </div>
+    <a class="gh-btn" href="https://github.com/greenpanda138" target="_blank" rel="noopener">All Projects on GitHub ↗</a>
+  </section>
+
   <!-- CLOSING -->
   <section class="closing" id="closing">
     <div class="cimg reveal"><img src="assets/booklesson.jpg" alt="Stick-figure lesson still from 48 Laws Daily"></div>
     <div class="reveal">
       <div class="script">The craft —</div>
       <h2 class="mega-solid">Videos Speak.<br>Comments Rumble.</h2>
-      <p>Every frame on this page came out of one small studio and one stubborn rule: no lazy shortcuts. Scripts are researched, topics are checked for saturation, and characters stand where physics says they should. That's the whole recipe — curiosity, craft, and respect for the viewer's minute.</p>
+      <p>Every frame and every pixel on this page came out of one small studio and one stubborn rule: no lazy shortcuts. Scripts are researched, topics are checked for saturation, websites are tested on real phones, and characters stand where physics says they should. That's the whole recipe — curiosity, craft, and respect for the viewer's minute.</p>
       <a class="grey-btn" href="https://www.youtube.com/@HistoryInAMinute-i3w" target="_blank" rel="noopener">Read More</a>
     </div>
   </section>
@@ -265,6 +340,7 @@
   <div>
     <a href="https://www.youtube.com/@unlivedlives-b1v" target="_blank" rel="noopener">Unlived Lives</a> ·
     <a href="https://www.youtube.com/@HistoryInAMinute-i3w" target="_blank" rel="noopener">History in a Minute</a> ·
+    <a href="https://github.com/greenpanda138" target="_blank" rel="noopener">GitHub</a> ·
     <a href="https://www.instagram.com/unlivedlivesofficial" target="_blank" rel="noopener">Instagram</a>
   </div>
   <div>© 2026 Farman Shah · Brewed in Pakistan</div>
@@ -276,11 +352,16 @@
   <a class="mlink" href="#story">Storyfeels</a>
   <a class="mlink" href="#style">The Style</a>
   <a class="mlink" href="#formats">Always On</a>
+  <a class="mlink" href="#roles">The Full Menu</a>
+  <a class="mlink" href="#websites">Websites</a>
   <a class="mlink" href="#closing">The Craft</a>
-  <div class="msub">FARMAN — CREATOR CO. · UNLIMITED STORIES, BREWED FRAME BY FRAME</div>
+  <div class="msub">FARMAN — CREATOR CO. · WEB · DESIGN · ADS · VIDEO · ANIMATION</div>
 </div>
 
 <script>
+/* marquee: duplicate track for a seamless loop */
+var mq=document.getElementById('mqTrack');mq.innerHTML+=mq.innerHTML;
+
 /* menu */
 var menu=document.getElementById('menu');
 document.getElementById('menuBtn').addEventListener('click',function(){menu.classList.add('open');menu.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';});
